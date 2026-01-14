@@ -1,0 +1,167 @@
+.profile-edit-wrapper {
+  width: 100%;
+  max-width: 480px; /* половина белой плашки внутри 1200px — идеально */
+  padding: 10px 0;
+}
+
+
+.edit-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.edit-subtitle {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 30px;
+  max-width: 600px;
+  text-align: left;
+}
+
+.edit-block {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.edit-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.edit-input {
+  width: 100%;
+  border: 1px solid #a6a6a6;
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  outline: none;
+  background: #fff;
+  color: #333;
+  border-radius: 5px;
+}
+
+.edit-input::placeholder {
+  color: #565656;
+}
+
+.small {
+  max-width: 140px;
+}
+
+.dob-row {
+  display: flex;
+  gap: 30px;
+}
+
+.bio-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-textarea {
+  width: 100%;
+  height: 70px;
+  border: 1px solid #a6a6a6;
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  resize: none;
+  border-radius: 0;
+  background: white;
+  border-radius: 5px;
+}
+
+.bio-wrapper::before {
+  content: "Bio";
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  color: #565656;
+  font-size: 0.95rem; /* размер как у обычного текста */
+  pointer-events: none;
+  transition: opacity 0.1s ease;
+}
+
+.bio-wrapper::after {
+  content: "You can share your travel style, hobbies, interests, and more";
+  position: absolute;
+  top: 36px; /* чуть ниже первой строки */
+  left: 14px;
+  color: #565656;
+  font-size: 0.8rem; /* уменьшенный размер */
+  pointer-events: none;
+  transition: opacity 0.1s ease;
+  line-height: 1.2;
+  max-width: calc(100% - 28px);
+}
+
+.bio-wrapper.has-text::before,
+.bio-wrapper.has-text::after {
+  opacity: 0;
+  visibility: hidden;
+}
+
+
+.edit-textarea::placeholder {
+  color: #565656;
+}
+
+.bio-helper {
+  font-size: 0.85rem;
+  color: #565656;
+  margin-top: 8px;
+}
+
+.radio-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.accessibility-sub {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 12px;
+  max-width: 420px;
+}
+
+.select-wrapper {
+  width: 100%;
+}
+
+.edit-select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #a6a6a6;
+  background: #fff;
+  font-size: 0.95rem;
+  color: #333;
+  border-radius: 0;
+}
+
+.edit-select option {
+  color: #333;
+}
+
+.save-button {
+  background: #07689F;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  width: 100%;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 0;
+  margin-top: 10px;
+}

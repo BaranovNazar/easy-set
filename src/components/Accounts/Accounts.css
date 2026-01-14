@@ -1,0 +1,450 @@
+/*Accounts.css*/
+
+.accounts-page {
+  min-height: calc(100vh - 200px);
+  background: #f9f9f9;
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.accounts-page * {
+  font-family: 'Poppins', sans-serif;
+}
+
+.accounts-container {
+  display: flex;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+  align-items: flex-start;
+}
+
+/* Sidebar Styles */
+.accounts-sidebar {
+  width: 320px;
+  background: transparent;
+  padding: 0;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.user-info-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 0;
+}
+
+.sidebar-description {
+  font-size: 0.9rem;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar-greeting {
+  font-size: 1.3rem;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+.sidebar-email {
+  font-size: 0.85rem;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+  color: #666;
+  margin-bottom: 0;
+  text-align: left;
+}
+
+.sidebar-description {
+  font-size: 0.9rem;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+  color: #666;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  border: none;
+  background: #ffffff;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: left;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  color: #333;
+  width: 100%;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar-item:hover {
+  background: #f5f5f5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.sidebar-item.active {
+  background: #e3f2fd;
+  color: #2c5aa0;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 4px 12px rgba(44, 90, 160, 0.15);
+}
+
+.sidebar-item.active:hover {
+  background: #d0e7ff;
+}
+
+.sidebar-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+  transition: opacity 0.3s;
+}
+
+.sidebar-item.active .sidebar-icon {
+  opacity: 1;
+  filter: brightness(0) saturate(100%) invert(27%) sepia(95%) saturate(1234%) hue-rotate(200deg) brightness(95%) contrast(89%);
+}
+
+.sidebar-text {
+  flex: 1;
+}
+
+.sidebar-arrow {
+  font-size: 1.2rem;
+  color: #999;
+  transition: transform 0.3s;
+}
+
+.sidebar-item.active .sidebar-arrow {
+  color: #2c5aa0;
+}
+
+.sidebar-item:hover .sidebar-arrow {
+  transform: translateX(3px);
+}
+
+.sign-out-item {
+  text-decoration: none;
+  color: #2c5aa0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  border: none;
+  background: #ffffff;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: left;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  width: 100%;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.sign-out-item:hover {
+  background: #f5f5f5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  color: #1e3f73;
+}
+
+/* Main Content Styles */
+.accounts-content {
+  flex: 1;
+  padding: 0;
+  overflow-y: auto;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.profile-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Info Section Styles */
+.info-section {
+  margin-bottom: 30px;
+}
+
+.info-section:last-child {
+  margin-bottom: 0;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.section-subtitle {
+  font-size: 0.9rem;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+  color: #666;
+  line-height: 1.5;
+  max-width: 600px;
+}
+
+.edit-button {
+  background: transparent;
+  border: none;
+  color: #2c5aa0;
+  font-size: 0.95rem;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  padding: 5px 10px;
+  transition: color 0.3s;
+  white-space: nowrap;
+}
+
+.edit-button:hover {
+  color: #1e3f73;
+  text-decoration: underline;
+}
+
+.info-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px 30px;
+  align-items: start;
+  grid-auto-flow: row;
+}
+
+.contact-fields {
+  grid-template-columns: 1fr 1fr;
+}
+
+.field-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field-label {
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.field-value {
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.field-value.placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+.section-placeholder {
+  text-align: left;
+  padding: 60px 20px;
+  color: #666;
+  font-family: 'Poppins', sans-serif;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.section-placeholder h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.section-placeholder p {
+  font-size: 1.1rem;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .accounts-container {
+    flex-direction: column;
+  }
+
+  .accounts-sidebar {
+    width: 100%;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 0;
+    gap: 5px;
+    flex: 0;
+  }
+
+  .sidebar-item {
+    white-space: nowrap;
+    min-width: fit-content;
+    flex-shrink: 0;
+  }
+
+  .accounts-content {
+    padding: 0;
+  }
+
+  .profile-card {
+    padding: 30px 20px;
+  }
+
+  .section-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .edit-button {
+    align-self: flex-start;
+  }
+
+  .info-fields {
+    gap: 15px 20px;
+  }
+
+  .field-label {
+    padding-right: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .accounts-page {
+    padding: 20px 10px;
+  }
+
+  .accounts-sidebar {
+    padding: 20px 15px;
+  }
+
+  .sidebar-greeting {
+    font-size: 1.3rem;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+  }
+
+  .accounts-content {
+    padding: 0;
+  }
+
+  .profile-card {
+    padding: 25px 15px;
+  }
+
+  .info-fields {
+    gap: 12px 15px;
+  }
+
+  .field-label {
+    padding-right: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .accounts-page {
+    padding: 15px 5px;
+  }
+
+  .accounts-container {
+    border-radius: 8px;
+  }
+
+  .sidebar-greeting {
+    font-size: 1.2rem;
+  }
+
+  .sidebar-email,
+  .sidebar-description {
+    font-size: 0.85rem;
+  }
+
+  .section-title {
+    font-size: 1.2rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .accounts-content {
+    padding: 0;
+  }
+
+  .profile-card {
+    padding: 20px 10px;
+  }
+
+  .info-fields {
+    gap: 10px 12px;
+  }
+
+  .field-label,
+  .field-value {
+    font-size: 0.9rem;
+  }
+
+  .field-label {
+    padding-right: 8px;
+  }
+}

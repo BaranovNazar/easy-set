@@ -1,0 +1,126 @@
+.preferences-page {
+  padding: 0 30px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.pref-card {
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  box-sizing: border-box;
+  margin-top: 30px;
+}
+
+/* Header */
+.pref-main-title {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.pref-main-subtitle {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Contact cards */
+.cs-cards {
+  display: flex;
+  gap: 20px;
+}
+
+.cs-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  gap: 15px;
+  border-radius: 6px;
+  align-items: flex-start;
+}
+
+.cs-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.cs-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Help button */
+.cs-help-btn {
+  width: fit-content;
+  padding: 12px 24px;
+  background-color: #07689F;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Help center info */
+.cs-help-info h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.cs-info-item {
+  margin-bottom: 20px;
+}
+
+.cs-info-item h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.cs-info-item p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* FAQ */
+.cs-faq h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.faq-item {
+  border-bottom: 1px solid #ddd;
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.faq-question img {
+  transition: transform 0.2s;
+}
+
+.faq-question img.open {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding-bottom: 15px;
+  font-size: 14px;
+  color: #555;
+}

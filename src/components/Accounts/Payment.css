@@ -1,0 +1,105 @@
+/* Контейнер страницы */
+.preferences-page {
+  padding: 0px 30px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Белая плашка */
+.pref-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* --- Главный заголовок --- */
+.pref-header-main h2.pref-main-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.pref-header-main p.pref-main-subtitle {
+  color: #666;
+  font-size: 16px;
+}
+
+/* --- Подзаголовки в секциях --- */
+.pref-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+/* --- Ряд с иконками платежных систем --- */
+.payment-icons-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: -3%;
+}
+
+.payment-icon {
+  height: 28px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.payment-icon:hover {
+  opacity: 0.75;
+}
+
+/* --- Поля ввода --- */
+.payment-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.payment-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.payment-input {
+  width: 53%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #999;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.payment-input:focus {
+  border-color: #07689F;
+}
+
+/* Extra: чтобы ровнять текст */
+.pref-section {
+  text-align: left;
+}
+
+.pref-header-main-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.pref-header-main {
+  flex: 1;
+}
+
+.payment-exp-date .payment-input {
+  max-width: 120px; /* ширина для поля даты */
+}

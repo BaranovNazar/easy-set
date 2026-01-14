@@ -1,0 +1,447 @@
+/* Hotel Reservation Page */
+.hr-reservation-page {
+  font-family: 'Arial', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hr-container {
+  max-width: 1077px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Confirmation Header */
+.hr-confirmation-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hr-confirmation-title {
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.hr-confirmation-black {
+  display: block;
+  font-size: 27px;
+  color: #000000;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: left;
+}
+
+.hr-confirmed-blue {
+  font-size: 42px;
+  color: #07689F;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+.hr-confirmation-message {
+  font-size: 16px;
+  color: black;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  margin: 0 auto;
+  text-align: left;
+}
+
+/* Ticket Container */
+.hr-ticket-container {
+  width: 1077px;
+  height: 330px;
+  overflow: hidden;
+  margin-bottom: 30px;
+  position: relative;
+  background-color: #ffffff;
+  
+}
+
+.hr-ticket-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.171) 50%,
+    rgba(0, 0, 0, 0.651) 100%
+  );
+  z-index: 1;
+}
+
+
+.hr-ticket-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 30px 40px;
+}
+
+/* Простые текстовые надписи на фоне */
+.hr-booking-number {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  font-size: 32px;
+  color: black;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.hr-check-info-simple {
+  position: absolute;
+  top: 75px;
+  left: 40px;
+  font-size: 18px;
+  color: black;
+  font-weight: 500;
+  z-index: 2;
+}
+
+.hr-hotel-roles-title {
+  position: absolute;
+  bottom: 120px;
+  left: 40px;
+  font-size: 26px;
+  color: white;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  z-index: 2;
+}
+
+.hr-check-times {
+  position: absolute;
+  bottom: 50px;
+  left: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 2;
+}
+
+.hr-check-in-time {
+  font-size: 20px;
+  color: white;
+  font-weight: 500;
+}
+
+.hr-check-out-time {
+  font-size: 20px;
+  color: white;
+  font-weight: 500;
+  margin-left: 20px;
+}
+
+.hr-secure-by {
+  position: absolute;
+  bottom: 70px;
+  right: 40px;
+  font-size: 20px;
+  color: white;
+  font-weight: 600;
+  text-align: right;
+  max-width: 300px;
+  z-index: 2;
+}
+
+/* Stays Table Container - ОТДЕЛЬНЫЙ БЛОК */
+.hr-stays-table-container {
+  width: 1077px;
+  margin-bottom: 25px;
+}
+
+.hr-stays-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+.hr-table-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  background: #A6A6A6;
+  height: 55px;
+}
+
+.hr-table-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.hr-table-cell:last-child {
+  border-right: none;
+}
+
+.hr-table-body {
+  background: #FFFFFF;
+}
+
+.hr-table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  height: 65px;
+}
+
+.hr-table-row .hr-table-cell {
+  color: #333333;
+  font-weight: 600;
+  font-size: 16px;
+  background: #FFFFFF;
+  border-right: 1px solid #E0E0E0;
+}
+
+.hr-table-row .hr-table-cell:last-child {
+  border-right: none;
+}
+
+/* Additional Info Container - ОТДЕЛЬНЫЙ БЛОК */
+.hr-additional-info-container {
+  width: 1077px;
+  margin-bottom: 40px;
+}
+
+.hr-additional-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.hr-additional-column {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hr-guest-info,
+.hr-service-info,
+.hr-meal-info {
+  padding: 16px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  width: 100%;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hr-guest-info {
+  color: black;
+}
+
+.hr-service-info {
+  color: black;
+}
+
+.hr-meal-info {
+  color: black;
+}
+
+/* Cancellation Policy Section */
+.hr-cancellation-section {
+  border-radius: 15px;
+  padding: 30px;
+  width: 1077px;
+  margin: 0 auto;
+}
+
+.hr-cancellation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #E0E0E0;
+}
+
+.hr-cancellation-title {
+  font-size: 28px;
+  color: black;
+  font-weight: 700;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.hr-pay-attention {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border-radius: 8px;
+}
+
+.hr-pay-attention-icon {
+  font-size: 22px;
+  color: black;
+}
+
+.hr-pay-attention-text {
+  font-size: 18px;
+  color: black;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hr-cancellation-content {
+  background: #F8F9FA;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #E0E0E0;
+}
+
+.hr-cancellation-text {
+  font-size: 16px;
+  color: #333333;
+  line-height: 1.6;
+  margin: 0;
+  text-align: justify;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .hr-container {
+    max-width: 95%;
+  }
+  
+  .hr-ticket-container,
+  .hr-stays-table-container,
+  .hr-additional-info-container,
+  .hr-cancellation-section {
+    width: 100% !important;
+    max-width: 1077px;
+  }
+  
+  .hr-ticket-content {
+    padding: 20px;
+  }
+  
+  .hr-booking-number {
+    left: 20px;
+    top: 20px;
+    font-size: 26px;
+  }
+  
+  .hr-check-info-simple {
+    left: 20px;
+    top: 60px;
+    font-size: 16px;
+  }
+  
+  .hr-hotel-roles-title {
+    left: 20px;
+    bottom: 100px;
+    font-size: 22px;
+  }
+  
+  .hr-check-times {
+    left: 20px;
+    bottom: 50px;
+  }
+  
+  .hr-secure-by {
+    right: 20px;
+    bottom: 50px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hr-confirmation-black {
+    font-size: 28px;
+  }
+  
+  .hr-confirmed-blue {
+    font-size: 32px;
+  }
+  
+  .hr-ticket-container {
+    height: auto;
+    min-height: 330px;
+  }
+  
+  .hr-booking-number {
+    font-size: 22px;
+    top: 15px;
+  }
+  
+  .hr-check-info-simple {
+    font-size: 14px;
+    top: 50px;
+  }
+  
+  .hr-hotel-roles-title {
+    font-size: 18px;
+    bottom: 120px;
+  }
+  
+  .hr-check-in-time,
+  .hr-check-out-time,
+  .hr-secure-by {
+    font-size: 16px;
+  }
+  
+  .hr-check-times {
+    flex-direction: column;
+    gap: 5px;
+    bottom: 60px;
+  }
+  
+  .hr-check-out-time {
+    margin-left: 0;
+  }
+  
+  .hr-secure-by {
+    position: static;
+    text-align: center;
+    margin-top: 20px;
+    max-width: 100%;
+  }
+  
+  .hr-table-header,
+  .hr-table-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .hr-table-cell:nth-child(4),
+  .hr-table-cell:nth-child(5),
+  .hr-table-cell:nth-child(6) {
+    display: none;
+  }
+  
+  .hr-additional-info {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .hr-cancellation-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}

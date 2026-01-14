@@ -1,0 +1,121 @@
+.preferences-page {
+  padding: 0px 30px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  align-items: flex-start;
+}
+
+.pref-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+  max-width: 1000px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* Заголовок страницы */
+.pref-header-main {
+  margin-bottom: 0;
+}
+
+.pref-header-main h2.pref-main-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+  margin-bottom: 5px;
+}
+
+.pref-header-main p.pref-main-subtitle {
+  color: #666;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Секции настроек */
+.pref-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+/* Подзаголовки секций */
+.pref-subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+/* Тексты секций */
+.pref-text {
+  font-size: 16px;
+  color: #666;
+  margin: 0 0 15px 0;
+  line-height: 1.5;
+}
+
+/* Контейнер для кнопок */
+.settings-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 40%;
+  margin-bottom: 20px;
+}
+
+/* Кнопки */
+.settings-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  border-radius: 4px;
+  border: 1px solid #999;
+  background-color: white;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background 0.2s, border-color 0.2s;
+  text-align: left;
+}
+
+.settings-btn:hover {
+  background-color: #f5f5f5;
+  border-color: #07689F;
+}
+
+.settings-btn span {
+  flex: 1;
+}
+
+.settings-arrow {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.delete-account-btn {
+  background: none;
+  border: none;
+  color: #07689F;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  align-self: flex-start;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.delete-account-btn:hover {
+  color: #054a73;
+  text-decoration: underline;
+}

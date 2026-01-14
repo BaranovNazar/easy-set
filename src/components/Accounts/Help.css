@@ -1,0 +1,88 @@
+.preferences-page {
+  padding: 0px 30px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  align-items: flex-start;
+}
+
+.pref-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+  box-sizing: border-box;
+  min-height: 540px; 
+  justify-content: flex-start; 
+}
+
+
+/* Заголовок */
+.pref-header-main h2.pref-main-title {
+  font-size: 28px;
+  font-weight: 700;;
+}
+
+.pref-header-main p.pref-main-subtitle {
+  color: #666;
+  font-size: 16px;
+}
+
+/* Кнопки Help */
+.help-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 40%;
+  margin-bottom: 160px;
+}
+
+.help-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  border-radius: 4px;
+  border: 1px solid #999;
+  background-color: white;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.help-btn:hover {
+  background-color: #f5f5f5;
+  border-color: #07689F;
+}
+
+.help-btn-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.help-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.help-arrow {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.help-layout {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.help-chat-wrapper {
+  margin-left: auto;
+}
+

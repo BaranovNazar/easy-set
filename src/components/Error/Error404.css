@@ -1,0 +1,49 @@
+.error-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.error-image-container {
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+}
+
+.error-image {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Кнопка поверх картинки */
+.return-btn-overlay {
+  position: absolute;
+  bottom: 90px; /* расстояние от низа фото */
+  left: 50%;
+  transform: translateX(-50%);
+  
+  background-color: #07689F;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  
+  transition: 0.2s ease;
+}
+
+.return-btn-overlay:hover {
+  background-color: #065a88;
+}
+
+.return-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}

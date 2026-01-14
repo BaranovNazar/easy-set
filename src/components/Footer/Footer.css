@@ -1,0 +1,151 @@
+.footer {
+  background: #f8f8f8;
+  color: #333;
+  padding: 40px 20px 20px;
+  border-top: 1px solid #ddd;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 30px;
+  margin-bottom: 30px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer-section h4 {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.footer-section a {
+  display: block;
+  color: #666;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.footer-section a:hover {
+  color: #333;
+}
+
+.payment-social-form-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px 0;
+  padding: 20px 0;
+  border-bottom: 1px solid #ddd;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.payment-methods {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.payment-icon {
+  height: 30px;
+  width: auto;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.payment-icon:hover {
+  opacity: 1;
+}
+
+.social-media {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s;
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  opacity: 0.7;
+  transition: all 0.3s;
+}
+
+.social-link:hover .social-icon {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.email-subscription {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.email-subscription h4 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #333;
+  font-weight: bold;
+  margin-right: 265px;
+}
+
+.subscription-form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.email-input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  width: 200px;
+}
+
+.email-input:focus {
+  outline: none;
+  border-color: #333;
+}
+
+.subscribe-btn {
+  padding: 8px 16px;
+  background: #07689F;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.subscribe-btn:hover {
+  background: #555;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 20px;
+  color: #666;
+}
+
+.copyright p {
+  font-size: 0.9rem;
+}

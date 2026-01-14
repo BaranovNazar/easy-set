@@ -1,0 +1,1157 @@
+/* Reset and Base Styles */
+.hi-hotel-information {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 20px 0;
+  background-color: #f8f9fa;
+}
+
+.hi-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Main Layout */
+.hi-main-content {
+  display: grid;
+  grid-template-columns: 519px 1fr;
+  gap: 30px;
+}
+
+/* ===== LEFT COLUMN ===== */
+.hi-left-column {
+  width: 519px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Hotel Images Section - 519x576 */
+.hi-hotel-images-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  height: 760px;
+  box-sizing: border-box;
+}
+
+.hi-hotel-main-info {
+  margin-bottom: 25px;
+}
+
+.hi-hotel-title {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: bold;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.hi-hotel-subtitle {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.hi-hotel-rating {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hi-rating-left {
+  display: flex;
+  align-items: center;
+}
+
+.hi-rating-score {
+  border: 1px solid #07689F;
+  color: #07689F;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 24px;
+  font-weight: bold;
+  min-width: 60px;
+  text-align: center;
+}
+
+.hi-rating-right {
+  flex: 1;
+}
+
+.hi-rating-text {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.hi-rating-progress {
+  width: 100%;
+}
+
+.hi-progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.hi-progress-fill {
+  height: 100%;
+  background: #07689F;
+  border-radius: 4px;
+}
+
+.hi-images-container {
+  display: flex;
+  gap: 20px;
+  height: calc(576px - 120px);
+}
+
+.hi-image-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 140px;
+}
+
+.hi-hotel-image-small {
+  width: 140px;
+  height: 120px;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hi-image-placeholder-small {
+  color: #666;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.hi-hotel-info-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.hi-location-info-section {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.hi-info-title {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.hi-location-info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hi-location-info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.hi-location-info-item:last-child {
+  border-bottom: none;
+}
+
+.hi-distance {
+  font-weight: bold;
+  color: #333;
+  font-size: 14px;
+}
+
+.hi-location-text {
+  color: #666;
+  font-size: 14px;
+}
+
+.hi-amenities-section {
+  flex: 1;
+}
+
+.hi-amenities-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.hi-amenity-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: white;
+}
+
+.hi-amenity-icon {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  color: #28a745;
+}
+
+.hi-amenity-text {
+  font-size: 14px;
+  color: #333;
+}
+
+/* Booking Details Container - 519x273 */
+.hi-booking-details-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  height: 600px;
+}
+
+.hi-booking-details-container .hi-section-title {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.hi-booking-dates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.hi-date-box {
+  border: 2px solid #007bff;
+  border-top: none;
+  border-right: none;
+  border-bottom: none;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+}
+
+
+
+.hi-date-label {
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.hi-date-value {
+  font-size: 16px;
+  color: #333;
+  text-align: left;
+}
+
+.hi-stay-details {
+  margin-bottom: 20px;
+}
+
+.hi-details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+.hi-detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.hi-dot {
+  font-size: 18px;
+  line-height: 1;
+  margin-top: 1px;
+  min-width: 10px;
+}
+
+.hi-detail-text {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.hi-guests-details {
+  margin-top: 8px;
+  padding-left: 15px;
+}
+
+.hi-guest-item {
+  padding: 3px 0;
+  color: #666;
+  font-size: 13px;
+}
+
+.hi-guest-item:before {
+  content: "– ";
+  color: #666;
+}
+
+.hi-room-info-section {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.hi-room-title {
+  font-size: 16px;
+  margin-bottom: 12px;
+  font-weight: 600;
+  text-align: left;
+}
+
+
+
+.hi-room-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.hi-spec-row {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Расстояние между иконкой и текстом */
+  margin-bottom: 8px; /* Отступ между строками */
+}
+
+.hi-spec-row:last-child {
+  margin-bottom: 0;
+}
+
+.hi-spec-item {
+  display: flex;
+  flex-direction:column;
+  gap: 4px;
+}
+
+.hi-spec-label {
+  font-size: 12px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.hi-spec-label2 {
+  font-size: 12px;
+  text-align: left;
+}
+
+.hi-spec-value {
+  font-weight: 100;
+}
+
+.hi-rating-small {
+  display: inline-block;
+}
+
+.hi-small-rating {
+  color: #07689F;
+  border: 1px solid #07689F;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.hi-hotel-features {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.hi-room-amenities {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hi-feature-tag,
+.hi-amenity-tag {
+  width: 149px;
+  height: 40px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  padding: 0 8px;
+  background-color: #d1ffc6;
+  border: 1px solid #28a745;
+}
+
+.hi-amenity-tag-tv {
+  width: 149px;
+  height: 40px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  padding: 0 8px;
+  background-color: #d1ffc6;
+  border: 1px solid #28a745;
+  margin-left: 143px;
+}
+
+
+
+/* ===== RIGHT COLUMN ===== */
+.hi-right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Payment Information Section */
+.hi-payment-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.hi-payment-title {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 25px;
+  font-weight: 600;
+  padding-bottom: 10px;
+}
+
+/* Price Summary */
+.hi-price-summary {
+  margin-bottom: 30px;
+}
+
+.hi-summary-title {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.hi-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.hi-price-row:last-child {
+  border-bottom: none;
+}
+
+.hi-price-label {
+  font-size: 14px;
+  color: #666;
+  flex: 1;
+}
+
+.hi-price-value {
+  font-size: 16px;
+  color: #333;
+  font-weight: 600;
+}
+
+.hi-price-period {
+  font-size: 12px;
+  color: #666;
+  width: 55px;
+  text-align: right;
+  font-weight: bold;
+}
+
+.hi-discount-value {
+  color: #666;
+  font-size: 16px;
+}
+
+.hi-text-100 {
+  color: red;
+  margin-right: 10px;
+}
+
+.hi-total-amount {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-top: 15px;
+  border-bottom: 1px solid black;
+}
+
+.hi-total-label {
+  font-size: 16px;
+  color: #333;
+  font-weight: 600;
+}
+
+.hi-total-value {
+  font-size: 24px;
+  color: green;
+  font-weight: bold;
+}
+
+/* Cancellation Policy */
+.hi-cancellation-policy {
+  background: #f8f9fa;
+  padding: 20px;
+}
+
+.hi-cancellation-title {
+  font-weight: bold;
+  font-size: 24px;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.hi-cancellation-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.hi-cancellation-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  background: white;
+  border-radius: 6px;
+}
+
+.hi-cancellation-text {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.hi-badge-icon {
+  color: #28a745;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.hi-badge-text {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.hi-payment-plan {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 4px solid #07689F;
+}
+
+.hi-payment-text {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.hi-payment-amount {
+  font-weight: 600;
+  color: #07689F;
+}
+
+.hi-payment-date {
+  font-weight: 600;
+  color: #dc3545;
+}
+
+/* Enter Your Information Section */
+.hi-enter-info-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* User Header */
+.hi-user-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.hi-user-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid gray;
+}
+
+.hi-user-info {
+  flex: 1;
+}
+
+.hi-user-name {
+  font-size: 18px;
+  color: #333;
+  margin: 0 0 4px 0;
+  font-weight: 600;
+}
+
+.hi-user-email {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.hi-check-history-btn {
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  color: #07689F;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.hi-check-history-btn:hover {
+  background: #e9ecef;
+  border-color: #07689F;
+}
+
+/* Divider */
+
+/* Booking For Section */
+.hi-section-subtitle {
+  font-size: 18px;
+  color: #333;
+  margin-top: 15px;
+  font-weight: 600;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.hi-booking-options {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.hi-booking-option {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #e0e0e0;
+  background: white;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.hi-booking-option:hover {
+  border-color: #07689F;
+  color: #07689F;
+}
+
+.hi-booking-option.hi-option-active {
+  background: #07689F;
+  color: white;
+  border-color: #07689F;
+}
+
+/* Enter Info Content */
+.hi-info-description {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.hi-edit-profile {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 500px;
+  gap: 8px;
+  color: #07689F;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 20px;
+  padding: 6px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: white;
+  transition: all 0.2s;
+}
+
+.hi-edit-profile:hover {
+  background: #f8f9fa;
+  border-color: #07689F;
+}
+
+.hi-edit-icon {
+  font-size: 16px;
+}
+
+/* Full Name Section */
+.hi-field-title {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.hi-name-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.hi-contact-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.hi-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hi-form-label {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+  text-align: left;
+}
+
+.hi-form-input {
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333;
+  background: white;
+  transition: border-color 0.2s;
+}
+
+.hi-form-input:focus {
+  outline: none;
+  border-color: #07689F;
+}
+
+.hi-form-input:read-only {
+  background: #f8f9fa;
+  color: #666;
+  cursor: not-allowed;
+}
+
+/* Assistance Section */
+.hi-assistance-description {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.hi-assistance-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.hi-select-wrapper {
+  position: relative;
+}
+
+.hi-form-select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333;
+  background: white;
+  appearance: none;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.hi-form-select:focus {
+  outline: none;
+  border-color: #07689F;
+}
+
+.hi-country-label-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hi-required-label {
+  font-size: 11px;
+  color: #dc3545;
+  font-weight: 500;
+}
+
+/* Add To Your Stay Section */
+.hi-add-stay-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.hi-add-stay-title {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 25px;
+  font-weight: 600;
+  padding-bottom: 10px;
+  text-align: left;
+}
+
+/* Add Option */
+.hi-add-option {
+  margin-bottom: 20px;
+}
+
+.hi-option-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.hi-checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.hi-checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #07689F;
+}
+
+.hi-checkbox-label {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.hi-discount-badge {
+  background: #28a745;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hi-option-subtitle {
+  font-size: 12px;
+  font-weight: 400;
+  margin: 0 0 8px 0;
+  text-align: left;
+  color: #333;
+}
+
+.hi-option-description {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.4;
+  margin: 0;
+  text-align: left;
+}
+
+/* Special Requests */
+.hi-special-requests {
+  padding-top: 10px;
+}
+
+.hi-special-notice {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.4;
+  margin: 0 0 10px 0;
+  font-style: italic;
+  text-align: left;
+}
+
+.hi-special-option {
+  margin: 20px 0;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+}
+
+/* Arrival Info */
+.hi-arrival-info {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.hi-arrival-title {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.hi-arrival-description {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.4;
+  margin: 0 0 8px 0;
+  text-align: left;
+}
+
+.hi-arrival-description strong {
+  color: #07689F;
+}
+
+.hi-arrival-note {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 8px 0;
+  text-align: left;
+}
+
+.hi-timezone-note {
+  font-size: 12px;
+  color: #666;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Bank Card Information Section */
+.hi-bank-card-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.hi-bank-card-title {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 25px;
+  font-weight: 600;
+  padding-bottom: 10px;
+  text-align: left;
+}
+
+/* Card Fields Grid */
+.hi-card-fields-grid {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.hi-card-label {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hi-card-input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.hi-card-input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333;
+  background: white;
+  transition: all 0.2s;
+}
+
+.hi-card-input:focus {
+  outline: none;
+  border-color: #07689F;
+  box-shadow: 0 0 0 2px rgba(7, 104, 159, 0.1);
+}
+
+.hi-card-input::placeholder {
+  color: #999;
+}
+
+/* Card Actions */
+.hi-card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.hi-save-card-option {
+  display: flex;
+  align-items: center;
+}
+
+.hi-payment-button {
+  background: #07689F;
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 150px;
+}
+
+.hi-payment-button:hover {
+  background: #218838;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.app-section-final {
+  padding: 60px 0;
+  margin-top: 60px;
+}
+
+.app-container-final {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.app-content-final {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-text-final {
+  flex: 1;
+  color: white;
+}
+
+.app-title-final {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.app-description-final {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+.app-security-final {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+.app-buttons-final {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.buttons-column {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.app-store-group,
+.google-play-group {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.app-store-btn,
+.google-play-btn {
+  width: 180px;
+  height: 60px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.qr-code {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
